@@ -19,5 +19,13 @@ def home():
 
 # BACKEND ROUTES
 
+@app.route("/submittodoitem", methods=["POST"])
+def submit_todo_item():
+    items.insert_one({
+        "itemName": request.form["itemName"],
+        "itemDescription": request.form["itemDescription"],
+    })
+    return "Item saved"
+
 if __name__ == "__main__":
     app.run(debug=True)
