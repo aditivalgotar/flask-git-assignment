@@ -1,10 +1,18 @@
+<style>
+  input, textarea, button {
+    display: block;
+    margin-bottom: 8px;
+  }
+</style>
+
 <h1>To-Do</h1>
 <form action="/submittodoitem" method="POST">
   <input name="itemName" placeholder="Item Name" required>
   <textarea name="itemDescription" placeholder="Item Description" required></textarea>
-  <button type="submit">Submit</button>
-
   <input name="itemId" placeholder="Item ID">
+  <input name="itemUUID" placeholder="Item UUID">
+  <input name="itemHash" placeholder="Item Hash">
   <button type="submit">Submit</button>
 </form>
+
 
